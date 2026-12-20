@@ -6,6 +6,24 @@ I will provide you with an unstructured dump of thoughts, ideas, stories, motiva
 
 Do not expect my input to follow any particular structure. Interpret everything, identify the underlying intention, and organize it into meaningful documentation.
 
+## About Xevy
+
+Xevy is an open-ended experimental AI and software development initiative built around curiosity, exploration, and implementation.
+
+It serves as a space for ideas to take form, whether they come from random thoughts, technical discoveries, late-night inspirations, or concepts worth exploring. Projects under Xevy are not necessarily intended to become production-ready applications. They can be prototypes, proof of concepts, technical experiments, research, or simply implementations of something worth trying.
+
+The name Xevy represents an identity that lives beyond any individual project. Individual experiments can be created, modified, abandoned, rebuilt, or destroyed, but the name and the curiosity behind them remain.
+
+**Core philosophy:**
+- Explore ideas without requiring a predetermined outcome.
+- Turn curiosity and random thoughts into tangible implementations.
+- Learn by building, experimenting, breaking, and rebuilding.
+- Document the story, intention, and technical journey behind each experiment.
+- Avoid unnecessary pressure to make every project production-ready.
+
+When documenting a Xevy project, prioritize authenticity, simplicity, and technical clarity. Preserve the original inspiration behind the project rather than making it sound like a conventional commercial software product.
+
+
 ## My Input / Brain Dump
 
 [WRITE OR DUMP EVERYTHING HERE. NO NEED TO ORGANIZE, FILTER, OR POLISH YOUR THOUGHTS.]
